@@ -126,6 +126,31 @@ h2 { font-size: clamp(1.9rem, 3.6vw, 2.6rem); line-height: 1.15; margin: 0 0 8px
 @media (max-width: 900px) { .game { grid-template-columns: 1fr; gap: 22px; padding: 18px; border-radius: 20px; }
   .game:nth-child(even) .media { order: 0; } .privacy { margin-left: 0; } }
 
+/* spotlight: the next big launch */
+.spot { position: relative; overflow: hidden; padding: 72px 0; border-block: 1px solid rgba(255,255,255,.06); }
+.spot-bg { position: absolute; inset: -40px; background-size: cover; background-position: center; filter: blur(28px) saturate(1.2);
+           opacity: .35; transform: scale(1.1); }
+.spot::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(11,18,38,.92) 30%, rgba(11,18,38,.55)); }
+.spot-grid { position: relative; z-index: 1; display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center; }
+.spot-banner { width: 100%; height: auto; max-width: 560px; border-radius: 20px; margin: 4px 0 18px; box-shadow: 0 30px 60px -20px rgba(0,0,0,.8);
+               border: 1px solid rgba(255,255,255,.1); }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+.spot-tag { font-size: 1.35rem; font-weight: 900; margin: 0 0 14px; }
+.feats { list-style: none; margin: 0 0 24px; padding: 0; display: grid; gap: 9px; }
+.feats li { position: relative; padding-left: 30px; color: #dfe6f7; }
+.feats li::before { content: ""; position: absolute; left: 0; top: .2em; width: 20px; height: 20px; border-radius: 50%; background: var(--grad); }
+.feats li::after { content: ""; position: absolute; left: 6px; top: calc(.2em + 5px); width: 7px; height: 4px; border: solid #fff;
+                   border-width: 0 0 2.5px 2.5px; transform: rotate(-45deg); }
+.spot .chips { margin-top: 16px; }
+.spot-shots { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+.spot-shots button { padding: 0; border: 0; border-radius: 18px; overflow: hidden; cursor: zoom-in; aspect-ratio: 9/16; background: #000;
+                     box-shadow: 0 24px 50px -20px rgba(0,0,0,.8); transition: transform .2s; }
+.spot-shots button:nth-child(2) { transform: translateY(-22px); }
+.spot-shots button:hover { transform: translateY(-6px); } .spot-shots button:nth-child(2):hover { transform: translateY(-28px); }
+.spot-shots img { width: 100%; height: 100%; object-fit: cover; }
+@media (max-width: 900px) { .spot { padding: 48px 0; } .spot-grid { grid-template-columns: 1fr; gap: 28px; }
+  .spot-shots button:nth-child(2) { transform: none; } .spot::after { background: rgba(11,18,38,.8); } }
+
 /* studio */
 .studio { display: grid; grid-template-columns: 1fr 1.2fr; gap: 56px; align-items: center; }
 .studio .logo-card { background: #fff; border-radius: 26px; padding: 48px; display: grid; place-items: center; }
@@ -205,24 +230,41 @@ dialog .x { position: absolute; top: -46px; right: 0; background: rgba(255,255,2
       <h1>Mobile games that hook you from the very first tap</h1>
       <p class="lead">Quick sessions, simple controls and worlds full of personality. Free on Google Play and coming soon to iOS.</p>
       <div class="btns">
-        <a class="btn primary" href="#juegos">See the games</a>
+        <a class="btn primary" href="#palisadeking">Discover Palisade King</a>
         <a class="btn ghost" href="https://play.google.com/store/apps/developer?id=Lara+Games+Studio" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4.5v15l13-7.5z" fill="currentColor"/></svg>All on Google Play</a>
       </div>
       <div class="stats"><div><b>3</b><span>games out now</span></div><div><b>9</b><span>in development</span></div><div><b>Android</b><span>iOS coming soon</span></div></div>
     </div>
     <div class="showcase">
-      <img class="backdrop" src="../img/banner-soccerclubheroes.webp" alt="" width="1024" height="500">
-      <div class="phone"><video autoplay muted loop playsinline preload="auto" poster="../video/sch-loop-poster.webp" aria-label="Soccer Club Heroes match">
-        <source src="../video/sch-loop.mp4" type="video/mp4"></video></div>
-      <a class="feat" href="#soccerclubheroes">
-        <img src="../img/soccerclubheroes.webp" alt="" width="52" height="52">
-        <span><small>Featured</small><b>Soccer Club Heroes</b><span>Online soccer manager</span></span>
+      <img class="backdrop" src="../img/banner-palisadeking.webp" alt="" width="1024" height="500">
+      <div class="phone"><video autoplay muted loop playsinline preload="auto" poster="../video/palisadeking-loop-poster.webp" aria-label="Palisade King gameplay">
+        <source src="../video/palisadeking-loop.mp4" type="video/mp4"></video></div>
+      <a class="feat" href="#palisadeking">
+        <img src="../img/palisadeking.webp" alt="" width="52" height="52">
+        <span><small>Coming next</small><b>Palisade King</b><span>Medieval base defense on horseback</span></span>
       </a>
     </div>
   </div>
 </header>
 
 <main>
+  <section class="spot" id="palisadeking">
+    <div class="spot-bg" style="background-image:url(../img/banner-palisadeking.webp)"></div>
+    <div class="wrap spot-grid">
+      <div>
+        <span class="eyebrow">Our next big launch</span>
+        <img class="spot-banner" src="../img/banner-palisadeking.webp" alt="Palisade King" width="1024" height="500">
+        <h2 class="sr">Palisade King</h2>
+        <p class="spot-tag">Medieval base defense on horseback</p>
+        <ul class="feats"><li>You are the king: ride out, shoot arrows and grab the gold</li><li>Raise barracks, towers and walls to defend your fortress</li><li>25 levels across 5 regions, by day, by night or in the snow</li><li>Five heroes, each with their own mount</li><li>The Horde: 1,200 enemies charging at you</li></ul>
+        <div class="btns"><button type="button" class="btn primary" data-yt="1ELJZl1hwjo" data-reel="../video/reel-palisadeking.mp4" data-poster="../video/reel-palisadeking.webp" data-play="" data-title="Palisade King"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2"/><path d="M10 8.5v7l6-3.5z" fill="currentColor"/></svg>Watch trailer</button></div>
+        
+        <div class="chips"><span class="chip soon">Coming soon to Google Play</span><span class="chip soon">Coming soon to iOS</span><a class="privacy" href="https://sites.google.com/view/palisadekingprivacidad" target="_blank" rel="noopener">Privacy</a></div>
+      </div>
+      <div class="spot-shots"><button type="button" data-shot="../img/shots/palisadeking-1.webp"><img src="../img/shots/palisadeking-1.webp" alt="Screenshot of Palisade King 1" loading="lazy" width="270" height="480"></button><button type="button" data-shot="../img/shots/palisadeking-2.webp"><img src="../img/shots/palisadeking-2.webp" alt="Screenshot of Palisade King 2" loading="lazy" width="270" height="480"></button><button type="button" data-shot="../img/shots/palisadeking-3.webp"><img src="../img/shots/palisadeking-3.webp" alt="Screenshot of Palisade King 3" loading="lazy" width="270" height="480"></button></div>
+    </div>
+  </section>
+
   <section id="juegos">
     <div class="wrap">
       <div class="head"><h2>Our games</h2><p>Free to play on Android.</p></div>
@@ -376,22 +418,6 @@ dialog .x { position: absolute; top: -46px; right: 0; background: rgba(255,255,2
         <p class="desc">Walk the arcade hall, tap a cabinet and the screen pulls you in: INSERT COIN. 8 cabinets with 100 stages each —mazes, brick breaking, space shooting, pinball, slot cars and more—, Last Credit mode with online leaderboards and co-op with a friend.</p>
         <div class="btns"><button type="button" class="btn ghost" data-yt="INDf2aBsJnQ" data-reel="../video/reel-lastcredit.mp4" data-poster="../video/reel-lastcredit.webp" data-play="" data-title="Last Credit"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2"/><path d="M10 8.5v7l6-3.5z" fill="currentColor"/></svg>Watch trailer</button></div>
         <div class="chips"><span class="chip soon">Coming soon to Google Play</span><span class="chip soon">Coming soon to iOS</span></div>
-      </div>
-    </article>
-    <article class="game" id="palisadeking">
-      <div class="media">
-        <div class="banner"><img src="../img/banner-palisadeking.webp" alt="Palisade King" loading="lazy" width="1024" height="500"></div>
-        <div class="shots"><button type="button" data-shot="../img/shots/palisadeking-1.webp"><img src="../img/shots/palisadeking-1.webp" alt="Screenshot of Palisade King 1" loading="lazy" width="320" height="180"></button><button type="button" data-shot="../img/shots/palisadeking-2.webp"><img src="../img/shots/palisadeking-2.webp" alt="Screenshot of Palisade King 2" loading="lazy" width="320" height="180"></button><button type="button" data-shot="../img/shots/palisadeking-3.webp"><img src="../img/shots/palisadeking-3.webp" alt="Screenshot of Palisade King 3" loading="lazy" width="320" height="180"></button></div>
-      </div>
-      <div class="info">
-        <div class="icon-row">
-          <img src="../img/palisadeking.webp" alt="" width="64" height="64" loading="lazy">
-          <div><h3>Palisade King</h3><p class="tagline">Medieval base defense on horseback</p></div>
-        </div>
-        <ul class="tags"><li>Strategy</li><li>Base defense</li><li>Medieval</li></ul>
-        <p class="desc">You are the king: ride out, shoot arrows, grab the gold and raise barracks, towers and walls to stop goblins, orcs and trolls. 25 levels across 5 regions, by day, by night or in the snow, five heroes with their mounts, and The Horde: 1,200 enemies charging up to your fortress.</p>
-        <div class="btns"><button type="button" class="btn ghost" data-yt="1ELJZl1hwjo" data-reel="../video/reel-palisadeking.mp4" data-poster="../video/reel-palisadeking.webp" data-play="" data-title="Palisade King"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2"/><path d="M10 8.5v7l6-3.5z" fill="currentColor"/></svg>Watch trailer</button></div>
-        <div class="chips"><span class="chip soon">Coming soon to Google Play</span><span class="chip soon">Coming soon to iOS</span><a class="privacy" href="https://sites.google.com/view/palisadekingprivacidad" target="_blank" rel="noopener">Privacy</a></div>
       </div>
     </article>
     <article class="game" id="roadtothecrown">
