@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
+Disallow: /tiktok/
 Sitemap: https://laragamesstudio.com/sitemap.xml
