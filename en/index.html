@@ -5,14 +5,14 @@
 <script>if (location.protocol === "http:" && location.hostname.endsWith("laragamesstudio.com")) location.replace("https://laragamesstudio.com" + location.pathname + location.search + location.hash);</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Lara Games Studio · Mobile games</title>
-<meta name="description" content="Independent mobile game studio. Soccer Club Heroes, WormBlaster, Noctidia and Grindwave, free on Google Play and coming soon to iOS.">
+<meta name="description" content="Independent mobile game studio. Palisade King, Soccer Club Heroes, WormBlaster, Noctidia, Grindwave, Nico and Slingwake, free on Google Play and coming soon to iOS.">
 <link rel="canonical" href="https://laragamesstudio.com/en/">
 <link rel="alternate" hreflang="es" href="https://laragamesstudio.com/"><link rel="alternate" hreflang="en" href="https://laragamesstudio.com/en/">
 <meta name="theme-color" content="#0b1226">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Lara Games Studio">
 <meta property="og:title" content="Lara Games Studio · Mobile games">
-<meta property="og:description" content="Independent mobile game studio. Soccer Club Heroes, WormBlaster, Noctidia and Grindwave, free on Google Play and coming soon to iOS.">
+<meta property="og:description" content="Independent mobile game studio. Palisade King, Soccer Club Heroes, WormBlaster, Noctidia, Grindwave, Nico and Slingwake, free on Google Play and coming soon to iOS.">
 <meta property="og:url" content="https://laragamesstudio.com/en/">
 <meta property="og:image" content="https://laragamesstudio.com/img/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
@@ -104,10 +104,8 @@ h2 { font-size: clamp(1.9rem, 3.6vw, 2.6rem); line-height: 1.15; margin: 0 0 8px
 .banner { border-radius: 18px; overflow: hidden; aspect-ratio: 1024/500; background: #000; position: relative; }
 .banner img { width: 100%; height: 100%; object-fit: cover; transition: transform .5s; }
 .game:hover .banner img { transform: scale(1.03); }
-.shots { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-top: 12px; }
-.shots.portrait { grid-template-columns: repeat(3, 1fr); }
-.shots button { padding: 0; border: 0; background: #000; border-radius: 12px; overflow: hidden; cursor: zoom-in; aspect-ratio: 16/9; }
-.shots.portrait button { aspect-ratio: 16/9; }
+.shots { display: flex; gap: 10px; margin-top: 12px; align-items: flex-start; }
+.shots button { flex: 1 1 0; min-width: 0; padding: 0; border: 0; background: #000; border-radius: 12px; overflow: hidden; cursor: zoom-in; }
 .shots img { width: 100%; height: 100%; object-fit: cover; transition: opacity .2s; }
 .shots button:hover img { opacity: .85; }
 .info .icon-row { display: flex; align-items: center; gap: 14px; margin-bottom: 14px; }
@@ -144,7 +142,7 @@ h2 { font-size: clamp(1.9rem, 3.6vw, 2.6rem); line-height: 1.15; margin: 0 0 8px
                    border-width: 0 0 2.5px 2.5px; transform: rotate(-45deg); }
 .spot .chips { margin-top: 16px; }
 .spot-shots { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
-.spot-shots button { padding: 0; border: 0; border-radius: 18px; overflow: hidden; cursor: zoom-in; aspect-ratio: 9/16; background: #000;
+.spot-shots button { padding: 0; border: 0; border-radius: 18px; overflow: hidden; cursor: zoom-in; aspect-ratio: 1/2; background: #000;
                      box-shadow: 0 24px 50px -20px rgba(0,0,0,.8); transition: transform .2s; }
 .spot-shots button:nth-child(2) { transform: translateY(-22px); }
 .spot-shots button:hover { transform: translateY(-6px); } .spot-shots button:nth-child(2):hover { transform: translateY(-28px); }
@@ -234,7 +232,7 @@ dialog .x { position: absolute; top: -46px; right: 0; background: rgba(255,255,2
         <a class="btn primary" href="#palisadeking">Discover Palisade King</a>
         <a class="btn ghost" href="https://play.google.com/store/apps/developer?id=Lara+Games+Studio" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4.5v15l13-7.5z" fill="currentColor"/></svg>All on Google Play</a>
       </div>
-      <div class="stats"><div><b>4</b><span>games out now</span></div><div><b>8</b><span>in development</span></div><div><b>Android</b><span>iOS coming soon</span></div></div>
+      <div class="stats"><div><b>7</b><span>games out now</span></div><div><b>5</b><span>in development</span></div><div><b>Android</b><span>iOS coming soon</span></div></div>
     </div>
     <div class="showcase">
       <img class="backdrop" src="../img/banner-palisadeking.webp" alt="" width="1024" height="500">
@@ -242,7 +240,7 @@ dialog .x { position: absolute; top: -46px; right: 0; background: rgba(255,255,2
         <source src="../video/palisadeking-loop.mp4" type="video/mp4"></video></div>
       <a class="feat" href="#palisadeking">
         <img src="../img/palisadeking.webp" alt="" width="52" height="52">
-        <span><small>Coming next</small><b>Palisade King</b><span>Medieval base defense on horseback</span></span>
+        <span><small>Out now</small><b>Palisade King</b><span>Medieval base defense on horseback</span></span>
       </a>
     </div>
   </div>
@@ -253,27 +251,27 @@ dialog .x { position: absolute; top: -46px; right: 0; background: rgba(255,255,2
     <div class="spot-bg" style="background-image:url(../img/banner-palisadeking.webp)"></div>
     <div class="wrap spot-grid">
       <div>
-        <span class="eyebrow">Our next big launch</span>
+        <span class="eyebrow">Our latest launch</span>
         <img class="spot-banner" src="../img/banner-palisadeking.webp" alt="Palisade King" width="1024" height="500">
         <h2 class="sr">Palisade King</h2>
         <p class="spot-tag">Medieval base defense on horseback</p>
-        <ul class="feats"><li>You are the king: ride out, shoot arrows and grab the gold</li><li>Raise barracks, towers and walls to defend your fortress</li><li>25 levels across 5 regions, by day, by night or in the snow</li><li>Five heroes, each with their own mount</li><li>The Horde: 1,200 enemies charging at you</li></ul>
-        <div class="btns"><button type="button" class="btn primary" data-yt="1ELJZl1hwjo" data-reel="../video/reel-palisadeking.mp4" data-poster="../video/reel-palisadeking.webp" data-play="" data-title="Palisade King"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2"/><path d="M10 8.5v7l6-3.5z" fill="currentColor"/></svg>Watch trailer</button></div>
+        <ul class="feats"><li>You are the king: move with one finger, your weapon attacks on its own and you grab the gold</li><li>Raise barracks, towers, walls and a gate that holds the siege</li><li>Three civilizations: humans, dwarves and elves, each with its own base and troops</li><li>25-level campaign, Story, The Horde, Endless and Conquest</li><li>Kingdom vs Kingdom, heroes, Relics and a War Pass</li></ul>
+        <div class="btns"><a class="badge" href="https://play.google.com/store/apps/details?id=com.laragamesstudio.palisadeking" target="_blank" rel="noopener"><img src="../img/badge-play-en.png" alt="Get it on Google Play" width="182" height="54"></a><button type="button" class="btn primary" data-yt="TME90tlKTYs" data-reel="../video/reel-palisadeking.mp4" data-poster="../video/reel-palisadeking.webp" data-play="https://play.google.com/store/apps/details?id=com.laragamesstudio.palisadeking" data-title="Palisade King"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2"/><path d="M10 8.5v7l6-3.5z" fill="currentColor"/></svg>Watch trailer</button></div>
         
-        <div class="chips"><span class="chip soon">Coming soon to Google Play</span><span class="chip soon">Coming soon to iOS</span><a class="privacy" href="https://sites.google.com/view/palisadekingprivacidad" target="_blank" rel="noopener">Privacy</a></div>
+        <div class="chips"><span class="chip soon">Coming soon to iOS</span><a class="privacy" href="https://sites.google.com/view/palisadekingprivacidad" target="_blank" rel="noopener">Privacy</a></div>
       </div>
-      <div class="spot-shots"><button type="button" data-shot="../img/shots/palisadeking-1.webp"><img src="../img/shots/palisadeking-1.webp" alt="Screenshot of Palisade King 1" loading="lazy" width="270" height="480"></button><button type="button" data-shot="../img/shots/palisadeking-2.webp"><img src="../img/shots/palisadeking-2.webp" alt="Screenshot of Palisade King 2" loading="lazy" width="270" height="480"></button><button type="button" data-shot="../img/shots/palisadeking-3.webp"><img src="../img/shots/palisadeking-3.webp" alt="Screenshot of Palisade King 3" loading="lazy" width="270" height="480"></button></div>
+      <div class="spot-shots"><button type="button" data-shot="../img/shots/en/palisadeking-1.webp"><img src="../img/shots/en/palisadeking-1.webp" alt="Screenshot of Palisade King 1" loading="lazy" width="270" height="540"></button><button type="button" data-shot="../img/shots/en/palisadeking-2.webp"><img src="../img/shots/en/palisadeking-2.webp" alt="Screenshot of Palisade King 2" loading="lazy" width="270" height="540"></button><button type="button" data-shot="../img/shots/en/palisadeking-3.webp"><img src="../img/shots/en/palisadeking-3.webp" alt="Screenshot of Palisade King 3" loading="lazy" width="270" height="540"></button></div>
     </div>
   </section>
 
   <section id="juegos">
     <div class="wrap">
-      <div class="head"><h2>Our games</h2><p>Free to play on Android.</p></div>
+      <div class="head"><h2>Our games</h2><p>Free to download on Android.</p></div>
       
     <article class="game" id="soccerclubheroes">
       <div class="media">
         <div class="banner"><img src="../img/banner-soccerclubheroes.webp" alt="Soccer Club Heroes" loading="lazy" width="1024" height="500"></div>
-        <div class="shots"><button type="button" data-shot="../img/shots/soccerclubheroes-1.webp"><img src="../img/shots/soccerclubheroes-1.webp" alt="Screenshot of Soccer Club Heroes 1" loading="lazy" width="320" height="180"></button><button type="button" data-shot="../img/shots/soccerclubheroes-2.webp"><img src="../img/shots/soccerclubheroes-2.webp" alt="Screenshot of Soccer Club Heroes 2" loading="lazy" width="320" height="180"></button><button type="button" data-shot="../img/shots/soccerclubheroes-3.webp"><img src="../img/shots/soccerclubheroes-3.webp" alt="Screenshot of Soccer Club Heroes 3" loading="lazy" width="320" height="180"></button></div>
+        <div class="shots"><button type="button" data-shot="../img/shots/en/soccerclubheroes-1.webp" style="flex-grow:1.778;aspect-ratio:960/540"><img src="../img/shots/en/soccerclubheroes-1.webp" alt="Screenshot of Soccer Club Heroes 1" loading="lazy" width="320" height="180"></button><button type="button" data-shot="../img/shots/en/soccerclubheroes-2.webp" style="flex-grow:0.562;aspect-ratio:540/960"><img src="../img/shots/en/soccerclubheroes-2.webp" alt="Screenshot of Soccer Club Heroes 2" loading="lazy" width="180" height="320"></button><button type="button" data-shot="../img/shots/en/soccerclubheroes-3.webp" style="flex-grow:0.562;aspect-ratio:540/960"><img src="../img/shots/en/soccerclubheroes-3.webp" alt="Screenshot of Soccer Club Heroes 3" loading="lazy" width="180" height="320"></button></div>
       </div>
       <div class="info">
         <div class="icon-row">
@@ -281,7 +279,7 @@ dialog .x { position: absolute; top: -46px; right: 0; background: rgba(255,255,2
           <div><h3>Soccer Club Heroes</h3><p class="tagline">Online soccer manager</p></div>
         </div>
         <ul class="tags"><li>Soccer</li><li>Manager</li><li>Online</li></ul>
-        <p class="desc">Build your club with its own crest, kit and stadium, and run every match live with your finger: passes, runs and tactics. Challenge the teams above you and beat the leader to move up a league on the spot.</p>
+        <p class="desc">You are the manager: tap to pass, drag to draw runs and shoot when you see the gap, with a tactical pause to change the formation. Design your club, sign heroes and legends, climb from Bronze to Diamond and challenge your friends in live online matches.</p>
         <div class="btns"><a class="badge" href="https://play.google.com/store/apps/details?id=com.laragamesstudio.soccerclubheroes" target="_blank" rel="noopener"><img src="../img/badge-play-en.png" alt="Get it on Google Play" width="182" height="54"></a><button type="button" class="btn ghost" data-yt="ZiIzdSAKV5o" data-reel="../video/reel-soccerclubheroes.mp4" data-poster="../video/reel-soccerclubheroes.webp" data-play="https://play.google.com/store/apps/details?id=com.laragamesstudio.soccerclubheroes" data-title="Soccer Club Heroes"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2"/><path d="M10 8.5v7l6-3.5z" fill="currentColor"/></svg>Watch trailer</button></div>
         <div class="chips"><span class="chip soon">Coming soon to iOS</span><a class="privacy" href="https://sites.google.com/view/lara-games-studio" target="_blank" rel="noopener">Privacy</a></div>
       </div>
@@ -289,7 +287,7 @@ dialog .x { position: absolute; top: -46px; right: 0; background: rgba(255,255,2
     <article class="game" id="wormblaster">
       <div class="media">
         <div class="banner"><img src="../img/banner-wormblaster.webp" alt="WormBlaster" loading="lazy" width="1024" height="500"></div>
-        <div class="shots"><button type="button" data-shot="../img/shots/wormblaster-1.webp"><img src="../img/shots/wormblaster-1.webp" alt="Screenshot of WormBlaster 1" loading="lazy" width="320" height="180"></button><button type="button" data-shot="../img/shots/wormblaster-2.webp"><img src="../img/shots/wormblaster-2.webp" alt="Screenshot of WormBlaster 2" loading="lazy" width="320" height="180"></button><button type="button" data-shot="../img/shots/wormblaster-3.webp"><img src="../img/shots/wormblaster-3.webp" alt="Screenshot of WormBlaster 3" loading="lazy" width="320" height="180"></button></div>
+        <div class="shots"><button type="button" data-shot="../img/shots/en/wormblaster-1.webp" style="flex-grow:0.562;aspect-ratio:540/960"><img src="../img/shots/en/wormblaster-1.webp" alt="Screenshot of WormBlaster 1" loading="lazy" width="180" height="320"></button><button type="button" data-shot="../img/shots/en/wormblaster-2.webp" style="flex-grow:0.562;aspect-ratio:540/960"><img src="../img/shots/en/wormblaster-2.webp" alt="Screenshot of WormBlaster 2" loading="lazy" width="180" height="320"></button><button type="button" data-shot="../img/shots/en/wormblaster-3.webp" style="flex-grow:0.562;aspect-ratio:540/960"><img src="../img/shots/en/wormblaster-3.webp" alt="Screenshot of WormBlaster 3" loading="lazy" width="180" height="320"></button></div>
       </div>
       <div class="info">
         <div class="icon-row">
@@ -297,7 +295,7 @@ dialog .x { position: absolute; top: -46px; right: 0; background: rgba(255,255,2
           <div><h3>WormBlaster</h3><p class="tagline">Offline arcade space shooter</p></div>
         </div>
         <ul class="tags"><li>Shoot &#x27;em up</li><li>Arcade</li><li>Offline</li></ul>
-        <p class="desc">Blast giant space serpents and their bosses. Pick one of 14 ships, stack upgrades that last the whole run and clear 12 sectors with 120 levels. Every week, a new challenge with an online leaderboard.</p>
+        <p class="desc">Blast giant space serpents —every piece you cut splits in two— and their three-phase bosses. Pick one of 14 ships, stack upgrades mid-run and clear 120 levels across 12 sectors. Every week, a new challenge with an online leaderboard.</p>
         <div class="btns"><a class="badge" href="https://play.google.com/store/apps/details?id=com.laragamesstudio.voidcoilbarrage" target="_blank" rel="noopener"><img src="../img/badge-play-en.png" alt="Get it on Google Play" width="182" height="54"></a><button type="button" class="btn ghost" data-yt="0oLgjBHC5zQ" data-reel="../video/reel-wormblaster.mp4" data-poster="../video/reel-wormblaster.webp" data-play="https://play.google.com/store/apps/details?id=com.laragamesstudio.voidcoilbarrage" data-title="WormBlaster"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2"/><path d="M10 8.5v7l6-3.5z" fill="currentColor"/></svg>Watch trailer</button></div>
         <div class="chips"><span class="chip soon">Coming soon to iOS</span><a class="privacy" href="https://sites.google.com/view/voidcoil-barrage-privacidad" target="_blank" rel="noopener">Privacy</a></div>
       </div>
@@ -305,15 +303,15 @@ dialog .x { position: absolute; top: -46px; right: 0; background: rgba(255,255,2
     <article class="game" id="noctidia">
       <div class="media">
         <div class="banner"><img src="../img/banner-noctidia.webp" alt="Noctidia" loading="lazy" width="1024" height="500"></div>
-        <div class="shots"><button type="button" data-shot="../img/shots/noctidia-1.webp"><img src="../img/shots/noctidia-1.webp" alt="Screenshot of Noctidia 1" loading="lazy" width="320" height="180"></button><button type="button" data-shot="../img/shots/noctidia-2.webp"><img src="../img/shots/noctidia-2.webp" alt="Screenshot of Noctidia 2" loading="lazy" width="320" height="180"></button><button type="button" data-shot="../img/shots/noctidia-3.webp"><img src="../img/shots/noctidia-3.webp" alt="Screenshot of Noctidia 3" loading="lazy" width="320" height="180"></button></div>
+        <div class="shots"><button type="button" data-shot="../img/shots/en/noctidia-1.webp" style="flex-grow:1.778;aspect-ratio:960/540"><img src="../img/shots/en/noctidia-1.webp" alt="Screenshot of Noctidia 1" loading="lazy" width="320" height="180"></button><button type="button" data-shot="../img/shots/en/noctidia-2.webp" style="flex-grow:1.778;aspect-ratio:960/540"><img src="../img/shots/en/noctidia-2.webp" alt="Screenshot of Noctidia 2" loading="lazy" width="320" height="180"></button><button type="button" data-shot="../img/shots/en/noctidia-3.webp" style="flex-grow:1.778;aspect-ratio:960/540"><img src="../img/shots/en/noctidia-3.webp" alt="Screenshot of Noctidia 3" loading="lazy" width="320" height="180"></button></div>
       </div>
       <div class="info">
         <div class="icon-row">
           <img src="../img/noctidia.webp" alt="" width="64" height="64" loading="lazy">
           <div><h3>Noctidia</h3><p class="tagline">Deckbuilding roguelike where Day and Night flip every turn</p></div>
         </div>
-        <ul class="tags"><li>Cards</li><li>Roguelike</li><li>Strategy</li></ul>
-        <p class="desc">Every turn the sky flips and your cards change sides: by day they attack, by night they protect you. 150 cards, three heroes —a bear, a fox and an owl— and bosses that change with the sky too.</p>
+        <ul class="tags"><li>Cards</li><li>Roguelike</li><li>No ads</li></ul>
+        <p class="desc">Every turn the sky flips and your cards turn over: choose which sky each enemy gets. 150 cards, three heroes —a bear, a fox and an owl—, bosses that change with the sky and a daily Dawn Challenge with a leaderboard. No ads, and it plays offline.</p>
         <div class="btns"><a class="badge" href="https://play.google.com/store/apps/details?id=com.laragamesstudio.noctidia" target="_blank" rel="noopener"><img src="../img/badge-play-en.png" alt="Get it on Google Play" width="182" height="54"></a><button type="button" class="btn ghost" data-yt="ZxJjTH5k7U8" data-reel="../video/reel-noctidia.mp4" data-poster="../video/reel-noctidia.webp" data-play="https://play.google.com/store/apps/details?id=com.laragamesstudio.noctidia" data-title="Noctidia"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2"/><path d="M10 8.5v7l6-3.5z" fill="currentColor"/></svg>Watch trailer</button></div>
         <div class="chips"><span class="chip soon">Coming soon to iOS</span><a class="privacy" href="https://sites.google.com/view/noctidia-privacidad" target="_blank" rel="noopener">Privacy</a></div>
       </div>
@@ -321,7 +319,7 @@ dialog .x { position: absolute; top: -46px; right: 0; background: rgba(255,255,2
     <article class="game" id="grindwave">
       <div class="media">
         <div class="banner"><img src="../img/banner-grindwave.webp" alt="Grindwave" loading="lazy" width="1024" height="500"></div>
-        <div class="shots"><button type="button" data-shot="../img/shots/grindwave-1.webp"><img src="../img/shots/grindwave-1.webp" alt="Screenshot of Grindwave 1" loading="lazy" width="320" height="180"></button><button type="button" data-shot="../img/shots/grindwave-2.webp"><img src="../img/shots/grindwave-2.webp" alt="Screenshot of Grindwave 2" loading="lazy" width="320" height="180"></button><button type="button" data-shot="../img/shots/grindwave-3.webp"><img src="../img/shots/grindwave-3.webp" alt="Screenshot of Grindwave 3" loading="lazy" width="320" height="180"></button></div>
+        <div class="shots"><button type="button" data-shot="../img/shots/en/grindwave-1.webp" style="flex-grow:1.778;aspect-ratio:960/540"><img src="../img/shots/en/grindwave-1.webp" alt="Screenshot of Grindwave 1" loading="lazy" width="320" height="180"></button><button type="button" data-shot="../img/shots/en/grindwave-2.webp" style="flex-grow:1.778;aspect-ratio:960/540"><img src="../img/shots/en/grindwave-2.webp" alt="Screenshot of Grindwave 2" loading="lazy" width="320" height="180"></button><button type="button" data-shot="../img/shots/en/grindwave-3.webp" style="flex-grow:1.778;aspect-ratio:960/540"><img src="../img/shots/en/grindwave-3.webp" alt="Screenshot of Grindwave 3" loading="lazy" width="320" height="180"></button></div>
       </div>
       <div class="info">
         <div class="icon-row">
@@ -329,9 +327,41 @@ dialog .x { position: absolute; top: -46px; right: 0; background: rgba(255,255,2
           <div><h3>Grindwave</h3><p class="tagline">One-finger arcade skating</p></div>
         </div>
         <ul class="tags"><li>Skate</li><li>Runner</li><li>One finger</li></ul>
-        <p class="desc">Loops, mega ramps, tricks and grinds across 7 worlds and 35 levels. Chain tricks, fill the bar and unleash Grindwave mode: double points and you smash through anything. Careful: fall twice in a row and they catch you.</p>
+        <p class="desc">Loops, mega ramps, tricks and grinds across 7 worlds and 35 levels, and every world ends with a chase: don&#x27;t get caught! Fill the bar with your combos to unleash Grindwave mode: double points and a coin magnet. A world leaderboard on every level.</p>
         <div class="btns"><a class="badge" href="https://play.google.com/store/apps/details?id=com.laragamesstudio.grindwave" target="_blank" rel="noopener"><img src="../img/badge-play-en.png" alt="Get it on Google Play" width="182" height="54"></a><button type="button" class="btn ghost" data-yt="OLPw768AHdw" data-reel="../video/reel-grindwave.mp4" data-poster="../video/reel-grindwave.webp" data-play="https://play.google.com/store/apps/details?id=com.laragamesstudio.grindwave" data-title="Grindwave"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2"/><path d="M10 8.5v7l6-3.5z" fill="currentColor"/></svg>Watch trailer</button></div>
         <div class="chips"><span class="chip soon">Coming soon to iOS</span><a class="privacy" href="https://sites.google.com/view/grindwave-privacidad" target="_blank" rel="noopener">Privacy</a></div>
+      </div>
+    </article>
+    <article class="game" id="nico">
+      <div class="media">
+        <div class="banner"><img src="../img/banner-nico.webp" alt="Nico" loading="lazy" width="1024" height="500"></div>
+        <div class="shots"><button type="button" data-shot="../img/shots/en/nico-1.webp" style="flex-grow:1.778;aspect-ratio:960/540"><img src="../img/shots/en/nico-1.webp" alt="Screenshot of Nico 1" loading="lazy" width="320" height="180"></button><button type="button" data-shot="../img/shots/en/nico-2.webp" style="flex-grow:1.778;aspect-ratio:960/540"><img src="../img/shots/en/nico-2.webp" alt="Screenshot of Nico 2" loading="lazy" width="320" height="180"></button><button type="button" data-shot="../img/shots/en/nico-3.webp" style="flex-grow:1.778;aspect-ratio:960/540"><img src="../img/shots/en/nico-3.webp" alt="Screenshot of Nico 3" loading="lazy" width="320" height="180"></button></div>
+      </div>
+      <div class="info">
+        <div class="icon-row">
+          <img src="../img/nico.webp" alt="" width="64" height="64" loading="lazy">
+          <div><h3>Nico</h3><p class="tagline">Platformer adventure</p></div>
+        </div>
+        <ul class="tags"><li>Platformer</li><li>Adventure</li><li>Family-friendly</li></ul>
+        <p class="desc">Bruto the grumpy gorilla has taken the Sun Gems: get them back across 40 levels with 3 hidden gems each. Ride Tora the tiger cub, outrun stampedes, avalanches and giant boulders and face Bruto in 5 boss fights. No game over and no purchases.</p>
+        <div class="btns"><a class="badge" href="https://play.google.com/store/apps/details?id=com.laragamesstudio.gemtrekker" target="_blank" rel="noopener"><img src="../img/badge-play-en.png" alt="Get it on Google Play" width="182" height="54"></a><button type="button" class="btn ghost" data-yt="8T8EumbZVg4" data-reel="../video/reel-nico.mp4" data-poster="../video/reel-nico.webp" data-play="https://play.google.com/store/apps/details?id=com.laragamesstudio.gemtrekker" data-title="Nico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2"/><path d="M10 8.5v7l6-3.5z" fill="currentColor"/></svg>Watch trailer</button></div>
+        <div class="chips"><span class="chip soon">Coming soon to iOS</span><a class="privacy" href="https://sites.google.com/view/gemtrekkerprivacidad" target="_blank" rel="noopener">Privacy</a></div>
+      </div>
+    </article>
+    <article class="game" id="slingwake">
+      <div class="media">
+        <div class="banner"><img src="../img/banner-slingwake.webp" alt="Slingwake" loading="lazy" width="1024" height="500"></div>
+        <div class="shots"><button type="button" data-shot="../img/shots/en/slingwake-1.webp" style="flex-grow:0.562;aspect-ratio:540/960"><img src="../img/shots/en/slingwake-1.webp" alt="Screenshot of Slingwake 1" loading="lazy" width="180" height="320"></button><button type="button" data-shot="../img/shots/en/slingwake-2.webp" style="flex-grow:0.562;aspect-ratio:540/960"><img src="../img/shots/en/slingwake-2.webp" alt="Screenshot of Slingwake 2" loading="lazy" width="180" height="320"></button><button type="button" data-shot="../img/shots/en/slingwake-3.webp" style="flex-grow:0.562;aspect-ratio:540/960"><img src="../img/shots/en/slingwake-3.webp" alt="Screenshot of Slingwake 3" loading="lazy" width="180" height="320"></button></div>
+      </div>
+      <div class="info">
+        <div class="icon-row">
+          <img src="../img/slingwake.webp" alt="" width="64" height="64" loading="lazy">
+          <div><h3>Slingwake</h3><p class="tagline">Space courier powered by gravity</p></div>
+        </div>
+        <ul class="tags"><li>Space</li><li>Gravity</li><li>No purchases</li></ul>
+        <p class="desc">You fly for a tiny space courier with little fuel to spare. Use the planets&#x27; gravity to cross the Solar System, from Earth to Neptune and beyond: 55 contracts, 31 celestial bodies, 5 ships to upgrade and a world leaderboard.</p>
+        <div class="btns"><a class="badge" href="https://play.google.com/store/apps/details?id=com.laragamesstudio.slingwake" target="_blank" rel="noopener"><img src="../img/badge-play-en.png" alt="Get it on Google Play" width="182" height="54"></a></div>
+        <div class="chips"><span class="chip soon">Coming soon to iOS</span><a class="privacy" href="https://sites.google.com/view/slingwake-privacidad" target="_blank" rel="noopener">Privacy</a></div>
       </div>
     </article>
     </div>
@@ -339,44 +369,12 @@ dialog .x { position: absolute; top: -46px; right: 0; background: rgba(255,255,2
 
   <section id="desarrollo" class="alt">
     <div class="wrap">
-      <div class="head"><h2>In development</h2><p>What&#x27;s coming next to Google Play and iOS.</p></div>
+      <div class="head"><h2>In development</h2><p>In closed testing now: what&#x27;s coming next to Google Play and iOS.</p></div>
       
-    <article class="game" id="nico">
-      <div class="media">
-        <div class="banner"><img src="../img/banner-nico.webp" alt="Nico" loading="lazy" width="1024" height="500"></div>
-        <div class="shots"><button type="button" data-shot="../img/shots/nico-1.webp"><img src="../img/shots/nico-1.webp" alt="Screenshot of Nico 1" loading="lazy" width="320" height="180"></button><button type="button" data-shot="../img/shots/nico-2.webp"><img src="../img/shots/nico-2.webp" alt="Screenshot of Nico 2" loading="lazy" width="320" height="180"></button><button type="button" data-shot="../img/shots/nico-3.webp"><img src="../img/shots/nico-3.webp" alt="Screenshot of Nico 3" loading="lazy" width="320" height="180"></button></div>
-      </div>
-      <div class="info">
-        <div class="icon-row">
-          <img src="../img/nico.webp" alt="" width="64" height="64" loading="lazy">
-          <div><h3>Nico</h3><p class="tagline">Platformer adventure</p></div>
-        </div>
-        <ul class="tags"><li>Platformer</li><li>Adventure</li></ul>
-        <p class="desc">Jump, explore and bring back the Sun Gems across 40 levels. Outrun stampedes, avalanches and giant boulders, find all 120 hidden gems and beat a fire-charging tiger and a rock-throwing gorilla.</p>
-        <div class="btns"><button type="button" class="btn ghost" data-yt="8T8EumbZVg4" data-reel="../video/reel-nico.mp4" data-poster="../video/reel-nico.webp" data-play="" data-title="Nico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2"/><path d="M10 8.5v7l6-3.5z" fill="currentColor"/></svg>Watch trailer</button></div>
-        <div class="chips"><span class="chip soon">Coming soon to Google Play</span><span class="chip soon">Coming soon to iOS</span><a class="privacy" href="https://sites.google.com/view/gemtrekkerprivacidad" target="_blank" rel="noopener">Privacy</a></div>
-      </div>
-    </article>
-    <article class="game" id="slingwake">
-      <div class="media">
-        <div class="banner"><img src="../img/banner-slingwake.webp" alt="Slingwake" loading="lazy" width="1024" height="500"></div>
-        <div class="shots"><button type="button" data-shot="../img/shots/slingwake-1.webp"><img src="../img/shots/slingwake-1.webp" alt="Screenshot of Slingwake 1" loading="lazy" width="320" height="180"></button><button type="button" data-shot="../img/shots/slingwake-2.webp"><img src="../img/shots/slingwake-2.webp" alt="Screenshot of Slingwake 2" loading="lazy" width="320" height="180"></button><button type="button" data-shot="../img/shots/slingwake-3.webp"><img src="../img/shots/slingwake-3.webp" alt="Screenshot of Slingwake 3" loading="lazy" width="320" height="180"></button></div>
-      </div>
-      <div class="info">
-        <div class="icon-row">
-          <img src="../img/slingwake.webp" alt="" width="64" height="64" loading="lazy">
-          <div><h3>Slingwake</h3><p class="tagline">Space courier powered by gravity</p></div>
-        </div>
-        <ul class="tags"><li>Space</li><li>Physics</li><li>Puzzle</li></ul>
-        <p class="desc">You fly for a tiny space courier with little fuel to spare. Use the planets&#x27; gravity to cross the Solar System and reach Andromeda: 92 contracts in 16 zones and 7 ships to upgrade.</p>
-        
-        <div class="chips"><span class="chip soon">Coming soon to Google Play</span><span class="chip soon">Coming soon to iOS</span><a class="privacy" href="https://sites.google.com/view/slingwake-privacidad" target="_blank" rel="noopener">Privacy</a></div>
-      </div>
-    </article>
     <article class="game" id="arcade15">
       <div class="media">
         <div class="banner"><img src="../img/banner-arcade15.webp" alt="Arcade 15" loading="lazy" width="1024" height="500"></div>
-        <div class="shots"><button type="button" data-shot="../img/shots/arcade15-1.webp"><img src="../img/shots/arcade15-1.webp" alt="Screenshot of Arcade 15 1" loading="lazy" width="320" height="180"></button><button type="button" data-shot="../img/shots/arcade15-2.webp"><img src="../img/shots/arcade15-2.webp" alt="Screenshot of Arcade 15 2" loading="lazy" width="320" height="180"></button><button type="button" data-shot="../img/shots/arcade15-3.webp"><img src="../img/shots/arcade15-3.webp" alt="Screenshot of Arcade 15 3" loading="lazy" width="320" height="180"></button></div>
+        <div class="shots"><button type="button" data-shot="../img/shots/arcade15-1.webp" style="flex-grow:0.562;aspect-ratio:540/960"><img src="../img/shots/arcade15-1.webp" alt="Screenshot of Arcade 15 1" loading="lazy" width="180" height="320"></button><button type="button" data-shot="../img/shots/arcade15-2.webp" style="flex-grow:0.562;aspect-ratio:540/960"><img src="../img/shots/arcade15-2.webp" alt="Screenshot of Arcade 15 2" loading="lazy" width="180" height="320"></button><button type="button" data-shot="../img/shots/arcade15-3.webp" style="flex-grow:0.562;aspect-ratio:540/960"><img src="../img/shots/arcade15-3.webp" alt="Screenshot of Arcade 15 3" loading="lazy" width="180" height="320"></button></div>
       </div>
       <div class="info">
         <div class="icon-row">
@@ -392,7 +390,7 @@ dialog .x { position: absolute; top: -46px; right: 0; background: rgba(255,255,2
     <article class="game" id="crazytraffic">
       <div class="media">
         <div class="banner"><img src="../img/banner-crazytraffic.webp" alt="Crazy Traffic Simulator" loading="lazy" width="1024" height="500"></div>
-        <div class="shots"><button type="button" data-shot="../img/shots/crazytraffic-1.webp"><img src="../img/shots/crazytraffic-1.webp" alt="Screenshot of Crazy Traffic Simulator 1" loading="lazy" width="320" height="180"></button><button type="button" data-shot="../img/shots/crazytraffic-2.webp"><img src="../img/shots/crazytraffic-2.webp" alt="Screenshot of Crazy Traffic Simulator 2" loading="lazy" width="320" height="180"></button><button type="button" data-shot="../img/shots/crazytraffic-3.webp"><img src="../img/shots/crazytraffic-3.webp" alt="Screenshot of Crazy Traffic Simulator 3" loading="lazy" width="320" height="180"></button></div>
+        <div class="shots"><button type="button" data-shot="../img/shots/crazytraffic-1.webp" style="flex-grow:0.562;aspect-ratio:540/960"><img src="../img/shots/crazytraffic-1.webp" alt="Screenshot of Crazy Traffic Simulator 1" loading="lazy" width="180" height="320"></button><button type="button" data-shot="../img/shots/crazytraffic-2.webp" style="flex-grow:0.562;aspect-ratio:540/960"><img src="../img/shots/crazytraffic-2.webp" alt="Screenshot of Crazy Traffic Simulator 2" loading="lazy" width="180" height="320"></button><button type="button" data-shot="../img/shots/crazytraffic-3.webp" style="flex-grow:0.562;aspect-ratio:540/960"><img src="../img/shots/crazytraffic-3.webp" alt="Screenshot of Crazy Traffic Simulator 3" loading="lazy" width="180" height="320"></button></div>
       </div>
       <div class="info">
         <div class="icon-row">
@@ -408,7 +406,7 @@ dialog .x { position: absolute; top: -46px; right: 0; background: rgba(255,255,2
     <article class="game" id="lastcredit">
       <div class="media">
         <div class="banner"><img src="../img/banner-lastcredit.webp" alt="Last Credit" loading="lazy" width="1024" height="500"></div>
-        <div class="shots"><button type="button" data-shot="../img/shots/lastcredit-1.webp"><img src="../img/shots/lastcredit-1.webp" alt="Screenshot of Last Credit 1" loading="lazy" width="320" height="180"></button><button type="button" data-shot="../img/shots/lastcredit-2.webp"><img src="../img/shots/lastcredit-2.webp" alt="Screenshot of Last Credit 2" loading="lazy" width="320" height="180"></button><button type="button" data-shot="../img/shots/lastcredit-3.webp"><img src="../img/shots/lastcredit-3.webp" alt="Screenshot of Last Credit 3" loading="lazy" width="320" height="180"></button></div>
+        <div class="shots"><button type="button" data-shot="../img/shots/lastcredit-1.webp" style="flex-grow:0.562;aspect-ratio:540/960"><img src="../img/shots/lastcredit-1.webp" alt="Screenshot of Last Credit 1" loading="lazy" width="180" height="320"></button><button type="button" data-shot="../img/shots/lastcredit-2.webp" style="flex-grow:0.562;aspect-ratio:540/960"><img src="../img/shots/lastcredit-2.webp" alt="Screenshot of Last Credit 2" loading="lazy" width="180" height="320"></button><button type="button" data-shot="../img/shots/lastcredit-3.webp" style="flex-grow:0.562;aspect-ratio:540/960"><img src="../img/shots/lastcredit-3.webp" alt="Screenshot of Last Credit 3" loading="lazy" width="180" height="320"></button></div>
       </div>
       <div class="info">
         <div class="icon-row">
@@ -424,7 +422,7 @@ dialog .x { position: absolute; top: -46px; right: 0; background: rgba(255,255,2
     <article class="game" id="roadtothecrown">
       <div class="media">
         <div class="banner"><img src="../img/banner-roadtothecrown.webp" alt="Road to the Crown" loading="lazy" width="1024" height="500"></div>
-        <div class="shots"><button type="button" data-shot="../img/shots/roadtothecrown-1.webp"><img src="../img/shots/roadtothecrown-1.webp" alt="Screenshot of Road to the Crown 1" loading="lazy" width="320" height="180"></button><button type="button" data-shot="../img/shots/roadtothecrown-2.webp"><img src="../img/shots/roadtothecrown-2.webp" alt="Screenshot of Road to the Crown 2" loading="lazy" width="320" height="180"></button><button type="button" data-shot="../img/shots/roadtothecrown-3.webp"><img src="../img/shots/roadtothecrown-3.webp" alt="Screenshot of Road to the Crown 3" loading="lazy" width="320" height="180"></button></div>
+        <div class="shots"><button type="button" data-shot="../img/shots/roadtothecrown-1.webp" style="flex-grow:0.562;aspect-ratio:540/960"><img src="../img/shots/roadtothecrown-1.webp" alt="Screenshot of Road to the Crown 1" loading="lazy" width="180" height="320"></button><button type="button" data-shot="../img/shots/roadtothecrown-2.webp" style="flex-grow:0.562;aspect-ratio:540/960"><img src="../img/shots/roadtothecrown-2.webp" alt="Screenshot of Road to the Crown 2" loading="lazy" width="180" height="320"></button><button type="button" data-shot="../img/shots/roadtothecrown-3.webp" style="flex-grow:0.562;aspect-ratio:540/960"><img src="../img/shots/roadtothecrown-3.webp" alt="Screenshot of Road to the Crown 3" loading="lazy" width="180" height="320"></button></div>
       </div>
       <div class="info">
         <div class="icon-row">
@@ -440,7 +438,7 @@ dialog .x { position: absolute; top: -46px; right: 0; background: rgba(255,255,2
     <article class="game" id="teehop">
       <div class="media">
         <div class="banner"><img src="../img/banner-teehop.webp" alt="Tee Hop" loading="lazy" width="1024" height="500"></div>
-        <div class="shots"><button type="button" data-shot="../img/shots/teehop-1.webp"><img src="../img/shots/teehop-1.webp" alt="Screenshot of Tee Hop 1" loading="lazy" width="320" height="180"></button><button type="button" data-shot="../img/shots/teehop-2.webp"><img src="../img/shots/teehop-2.webp" alt="Screenshot of Tee Hop 2" loading="lazy" width="320" height="180"></button><button type="button" data-shot="../img/shots/teehop-3.webp"><img src="../img/shots/teehop-3.webp" alt="Screenshot of Tee Hop 3" loading="lazy" width="320" height="180"></button></div>
+        <div class="shots"><button type="button" data-shot="../img/shots/teehop-1.webp" style="flex-grow:0.450;aspect-ratio:432/960"><img src="../img/shots/teehop-1.webp" alt="Screenshot of Tee Hop 1" loading="lazy" width="144" height="320"></button><button type="button" data-shot="../img/shots/teehop-2.webp" style="flex-grow:0.450;aspect-ratio:432/960"><img src="../img/shots/teehop-2.webp" alt="Screenshot of Tee Hop 2" loading="lazy" width="144" height="320"></button><button type="button" data-shot="../img/shots/teehop-3.webp" style="flex-grow:0.450;aspect-ratio:432/960"><img src="../img/shots/teehop-3.webp" alt="Screenshot of Tee Hop 3" loading="lazy" width="144" height="320"></button></div>
       </div>
       <div class="info">
         <div class="icon-row">
@@ -462,7 +460,7 @@ dialog .x { position: absolute; top: -46px; right: 0; background: rgba(255,255,2
       <div>
         <h2>The studio</h2>
         <p>Lara Games Studio is an independent studio from Spain. We design mobile games you understand in seconds and enjoy in short sessions, each one with its own visual style.</p><p>We keep caring for every game after launch: we listen to players and keep updating it with new content.</p>
-        <div class="values"><div><b>Short sessions</b><span>Perfect for any moment of the day.</span></div><div><b>Easy to learn</b><span>Controls designed for one finger.</span></div><div><b>Free to play</b><span>Download them and play for free.</span></div></div>
+        <div class="values"><div><b>Short sessions</b><span>Perfect for any moment of the day.</span></div><div><b>Easy to learn</b><span>Controls designed for one finger.</span></div><div><b>Free to start</b><span>Download them and play without paying: purchases are optional.</span></div></div>
       </div>
     </div>
   </section>
